@@ -44,7 +44,7 @@ variable "admin_source_cidr" {
 }
 
 variable "location" {
-  description = "Azure region"
+  description = "Region where network resources will be created"
   type        = string
 }
 
