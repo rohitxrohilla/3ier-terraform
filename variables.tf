@@ -5,7 +5,7 @@ variable "location" {
 }
 
 variable "ssh_public_key" {
-  description = "Path to SSH public key"
+  description = "SSH public key used to access Azure VMs"
   type        = string
 }
 
