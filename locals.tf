@@ -7,6 +7,7 @@ locals {
     Environment = local.environment
     ManagedBy   = "Terraform"
     Project     = "Three-Tier-Architecture"
+    Testing = "tag test"
   }
 
   vm_size = {
