@@ -14,6 +14,6 @@ locals {
     default = "Standard_B2atss_v2"
     dev     = "Standard_B2ats_v2"
     staging = "Standard_B2ats_v2"
-    prod    = "Standard_D2s_v5"
+    prod    = "Standard_D2as_v4"
   }
 }
