@@ -1,7 +1,6 @@
 variable "location" {
   description = "Azure region"
   type        = string
-  default     = "eastasia"
 }
 
 variable "ssh_public_key" {
